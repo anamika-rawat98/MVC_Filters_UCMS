@@ -1,0 +1,214 @@
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/appsettings.Development.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/appsettings.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.staticwebassets.runtime.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.staticwebassets.endpoints.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.deps.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.runtimeconfig.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Assignment 3.pdb
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.AssemblyInfoInputs.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.AssemblyInfo.cs
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.csproj.CoreCompileInputs.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.MvcApplicationPartsAssemblyInfo.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.RazorAssemblyInfo.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.RazorAssemblyInfo.cs
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/scopedcss/bundle/Assignment 3.styles.css
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/scopedcss/projectbundle/Assignment 3.bundle.scp.css
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/z88q76k82w-{0}-lugek5hnai-lugek5hnai.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/bhd351soqc-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/oydsr0xqlu-{0}-fr7q2aak1r-fr7q2aak1r.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/f51kua2yop-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/514xzkrsvg-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/e9uaxh8xu6-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/e9pc1j0koo-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/zcjbu974a2-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/vmrip0uqsp-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/7yxi7k7wv5-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/x94mllz1e7-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/5cew6ttnk8-{0}-ub07r2b239-ub07r2b239.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/h0ccian7lv-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/f1nl4rqhdb-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/oi3k9giz4n-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/cvce8fu825-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/arvqh71kcm-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/siu2yfmzjc-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/98ksuwwk9x-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/ycapqvd79r-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/c0yplbq2vt-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/b92enk5oz1-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/fhnij779l5-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/yp9859ms10-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/00lgzzojr7-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/pssgcnspe6-{0}-06098lyss8-06098lyss8.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/ub9wg7rybz-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/cgynp6nhrw-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/akpvr8c68f-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/rgd4kj9eq3-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/kzdm6tk72k-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/pdz7whxua1-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/e5rf6h2ydp-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/r0h3eusl6k-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/4hptabqr7z-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/qhboljgzex-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/vl0wags5r0-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/5wrm8frrf7-{0}-493y06b0oq-493y06b0oq.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/4q3rlbfmnv-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/xbkuvs5sgp-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/x0uo88l4hb-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/m5r4z09du8-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/qkjnlpfcw7-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/rst3ugcc1x-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/0xcl6tbstq-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/7ys8si1k8o-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/df9ospui23-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/6dgza3z4e3-{0}-47otxtyo56-47otxtyo56.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/23hm3rihgk-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/dn3jg5o8pf-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/lgt2cm9axy-{0}-ilo7uva0vt-ilo7uva0vt.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/8hakba70o3-{0}-qlccset4i1-qlccset4i1.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/xp9d9g26sl-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/4baxbztttv-{0}-ag7o75518u-ag7o75518u.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/argx6nw89d-{0}-xzw0cte36n-xzw0cte36n.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/2jmry76zhv-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/d5l7ox09t6-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/z1tciw4w2f-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/a4oxw3wuuo-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/ca46ccssbm-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/n57oa1gjbj-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/z4cncbgqfg-{0}-jfsiqqwiad-jfsiqqwiad.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/3nxa7iihei-{0}-kxy68ta2uc-kxy68ta2uc.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/compressed/5p002vlshn-{0}-kxy68ta2uc-kxy68ta2uc.gz
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/staticwebassets.build.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/staticwebassets.development.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/swae.build.ex.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/refint/Assignment 3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.pdb
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.genruntimeconfig.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/ref/Assignment 3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.Data.Sqlite.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Sqlite.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.Extensions.DependencyModel.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/SQLitePCLRaw.batteries_v2.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/SQLitePCLRaw.core.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/SQLitePCLRaw.provider.e_sqlite3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-arm/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-arm64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-armel/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-mips64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-musl-arm/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-musl-arm64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-musl-s390x/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-musl-x64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-ppc64le/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-riscv64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-s390x/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-x64/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/linux-x86/native/libe_sqlite3.so
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/maccatalyst-x64/native/libe_sqlite3.dylib
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/osx-arm64/native/libe_sqlite3.dylib
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/osx-x64/native/libe_sqlite3.dylib
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/win-arm/native/e_sqlite3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/win-arm64/native/e_sqlite3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/win-x64/native/e_sqlite3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/runtimes/win-x86/native/e_sqlite3.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignment 3.csproj.AssemblyReference.cache
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/obj/Debug/net10.0/Assignme.B01EBD87.Up2Date
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Humanizer.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.Build.Framework.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Microsoft.VisualStudio.SolutionPersistence.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Mono.TextTemplating.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.CodeDom.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.Composition.AttributedModel.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.Composition.Convention.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.Composition.Hosting.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.Composition.Runtime.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/System.Composition.TypedParts.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+/Users/anamikarawat/Desktop/🎒Conestoga 🎒/Semester 2/MS Web Technologies(dot net)/Assignment 3/Assignment 3/Assignment 3/bin/Debug/net10.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll

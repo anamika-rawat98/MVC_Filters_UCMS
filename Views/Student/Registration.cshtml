@@ -1,0 +1,35 @@
+@model IEnumerable<Assignment_3.Models.Course>
+@{
+    ViewData["Title"] = "Course Registration";
+}
+
+<h1>Course Registration</h1>
+
+<p>Select a course to register.</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Code</th>
+            <th>Title</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var course in Model)
+        {
+            <tr>
+                <td>@course.Code</td>
+                <td>@course.Title</td>
+                <td>
+                    <form asp-action="Register" method="post" class="d-inline">
+                        <input type="hidden" name="courseId" value="@course.Id" />
+                        <button class="btn btn-sm btn-success" type="submit">Register</button>
+                    </form>
+                    <a class="btn btn-sm btn-outline-primary" asp-controller="Course" asp-action="Details" asp-route-id="@course.Id">Details</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
